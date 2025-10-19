@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunForm - 楽しいフォームアプリ</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 FunForm 🎉</h1>
+        <p class="subtitle">楽しいフォームアプリで遊ぼう！</p>
+        
+        <div class="app-links">
+            <div class="app-card">
+                <h2>✨ あだ名ジェネレーター</h2>
+                <p>あなたの名前からかっこいいあだ名を作ります！</p>
+                <a href="/nickname" class="btn">あだ名を作る</a>
+            </div>
+            
+            <div class="app-card">
+                <h2>📝 ポエム自動生成</h2>
+                <p>3つのキーワードからあなただけのポエムを作ります</p>
+                <a href="/poem" class="btn">ポエムを作る</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

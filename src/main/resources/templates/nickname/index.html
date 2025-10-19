@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あだ名ジェネレーター - FunForm</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ あだ名ジェネレーター</h1>
+        <p class="subtitle">あなたの名前からかっこいいあだ名を作ります！</p>
+        
+        <form action="/nickname/result" method="post" class="form-box">
+            <div class="form-group">
+                <label for="userName">あなたの名前</label>
+                <input type="text" id="userName" name="userName" placeholder="例: 博幸" required>
+            </div>
+            
+            <div class="form-group">
+                <label>雰囲気を選んでください</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="style" value="cool" checked>
+                        <span>😎 かっこいい風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="style" value="cute">
+                        <span>🌸 かわいい風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="style" value="traditional">
+                        <span>🎋 古風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="style" value="hero">
+                        <span>🦸 ヒーロー風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="style" value="mysterious">
+                        <span>🌙 ミステリアス風</span>
+                    </label>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">あだ名を作る</button>
+        </form>
+        
+        <a href="/" class="back-link">← トップに戻る</a>
+    </div>
+</body>
+</html>

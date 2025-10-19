@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あだ名結果 - FunForm</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ あなたのあだ名 ✨</h1>
+        
+        <div class="result-box">
+            <div class="result-item">
+                <span class="label">元の名前:</span>
+                <span class="value" th:text="${userName}">博幸</span>
+            </div>
+            
+            <div class="result-item">
+                <span class="label">選んだ雰囲気:</span>
+                <span class="value" th:text="${styleName}">かっこいい風</span>
+            </div>
+            
+            <div class="result-nickname">
+                <p class="nickname-label">あなたのあだ名は...</p>
+                <p class="nickname" th:text="${nickname}">伝説の博幸王</p>
+            </div>
+        </div>
+        
+        <div class="button-group">
+            <a href="/nickname" class="btn btn-secondary">もう一度作る</a>
+            <a href="/" class="btn btn-outline">トップに戻る</a>
+        </div>
+    </div>
+</body>
+</html>

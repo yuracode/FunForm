@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポエム自動生成 - FunForm</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 ポエム自動生成</h1>
+        <p class="subtitle">3つのキーワードから、あなただけのポエムを作ります</p>
+        
+        <form action="/poem/result" method="post" class="form-box">
+            <div class="form-group">
+                <label for="keyword1">キーワード1</label>
+                <input type="text" id="keyword1" name="keyword1" placeholder="例: 翼" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="keyword2">キーワード2</label>
+                <input type="text" id="keyword2" name="keyword2" placeholder="例: 運命" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="keyword3">キーワード3</label>
+                <input type="text" id="keyword3" name="keyword3" placeholder="例: 光" required>
+            </div>
+            
+            <div class="form-group">
+                <label>ポエムの雰囲気を選んでください</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="adventure" checked>
+                        <span>🗺️ 冒険風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="fantasy">
+                        <span>🧙 ファンタジー風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="chuunibyou">
+                        <span>⚡ 中二病風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="romance">
+                        <span>💕 恋愛ポエム風</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="encouragement">
+                        <span>💪 励まし系</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="poemStyle" value="philosophical">
+                        <span>🤔 哲学的</span>
+                    </label>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">ポエムを作る</button>
+        </form>
+        
+        <a href="/" class="back-link">← トップに戻る</a>
+    </div>
+</body>
+</html>
